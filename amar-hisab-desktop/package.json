@@ -9,8 +9,8 @@
   "scripts": {
     "start": "electron .",
     "test": "node --test tests/*.test.cjs",
-    "dist:win": "electron-builder --win nsis",
-    "dist:win:portable": "electron-builder --win portable",
+    "dist:win": "electron-builder --win nsis --publish never",
+    "dist:win:portable": "electron-builder --win portable --publish never",
     "dist:linux": "electron-builder --linux AppImage deb"
   },
   "dependencies": {

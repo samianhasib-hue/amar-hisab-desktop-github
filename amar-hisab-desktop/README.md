@@ -26,7 +26,7 @@ Windows `.exe` বানানোর সবচেয়ে সহজ উপায় G
 1. এই ফোল্ডারের সব ফাইল GitHub repository-তে আপলোড করো।
 2. Repository-র default branch-এর নাম `main` রাখো এবং Actions চালু রাখো।
 3. `main` branch-এ push করলে Actions থেকে **Amar-Hisab-Windows-Installer** artifact পাওয়া যাবে।
-4. স্থায়ী Release বানাতে version tag push করো, যেমন `v1.0.0`। ওই tag-এর জন্য GitHub Release-এ Windows Setup `.exe` যুক্ত হবে।
+4. সাধারণ `main` push-এ শুধু Workflow Artifact তৈরি হবে। স্থায়ী Release বানাতে version tag push করো, যেমন `v1.0.0`; আলাদা GitHub Release step `.exe` যুক্ত করবে।
 5. GitHub Release থেকে `Amar-Hisab-Setup-1.0.0.exe` ডাউনলোড করে Windows-এ install করো।
 
 Tag push করার উদাহরণ:
