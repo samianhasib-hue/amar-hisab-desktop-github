@@ -1,0 +1,14 @@
+{
+  "format": "amar-hisab-mobile-export",
+  "version": 1,
+  "transactions": [
+    {
+      "id": "exp-001",
+      "date": "2026-12-01",
+      "type": "expense",
+      "amount": 120,
+      "category": "খাবার",
+      "note": "দুপুরের খাবার"
+    }
+  ]
+}
